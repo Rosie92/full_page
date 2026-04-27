@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>MENTREE</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+<header class="header" id="top">
+    <div class="header-inner">
+        <div class="logo"><a href="index.html">MENTREE</a></div>
+
+        <button class="grid-menu" type="button" onclick="toggleMenu()" aria-label="메뉴 열기">
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<div class="menu-overlay" id="menuOverlay">
+    <div class="menu-top">
+        <div class="logo menu-logo">MENTREE</div>
+        <button class="close-btn" type="button" onclick="toggleMenu()" aria-label="메뉴 닫기"></button>
+    </div>
+
+    <nav class="menu-list">
+        <a href="index.html" class="menu-link">홈으로</a>
+        <a href="social-worker.html" class="menu-link">사회복지사 2급</a>
+        <a href="childcare.html" class="menu-link">보육교사 2급</a>
+        <a href="counseling-graduate.html" class="menu-link">상담심리 교육대학원</a>
+        <a href="engineer.html" class="menu-link">산업/기사 자격증</a>
+        <a href="nursing.html" class="menu-link">간호학과</a>
+        <a href="emt.html" class="menu-link">응급구조학과</a>
+        <a href="computer-science.html" class="menu-link">컴퓨터공학과</a>
+        <a href="practical-music.html" class="menu-link">실용음악과</a>
+
+        <div class="menu-item">
+            <button class="menu-title menu-title--highlight" type="button" onclick="toggleAccordion(this)">
+                상담 예약 <span>⌄</span>
+            </button>
+
+            <div class="submenu">
+                <a href="https://open.kakao.com/o/s4veBH0h" target="_blank" rel="noopener">카카오톡 상담</a>
+                <a href="https://naver.me/5jBFS7yV" target="_blank" rel="noopener">네이버폼 상담예약</a>
+                <a href="tel:010-4186-7415">전화 상담</a>
+            </div>
+        </div>
+    </nav>
+</div>
+
+<main class="wrap">
+    <div class="imgBox"><img src="assets/img/child/1.png" alt=""></div>
+    <div class="imgBox"><img src="assets/img/child/2.png" alt=""></div>
+    <div class="imgBox"><img src="assets/img/child/3.png" alt=""></div>
+
+    <section class="last">
+        <div class="callArea">
+            <img src="assets/img/6.png" alt="">
+
+            <a class="callLink kakao"
+               href="https://open.kakao.com/o/s4veBH0h"
+               target="_blank"
+               rel="noopener"
+               aria-label="카카오톡 상담"></a>
+
+            <a class="callLink form"
+               href="https://naver.me/5jBFS7yV"
+               target="_blank"
+               rel="noopener"
+               aria-label="네이버폼 상담예약"></a>
+
+            <a class="callLink phone"
+               href="tel:010-4186-7415"
+               aria-label="전화 상담"></a>
+        </div>
+    </section>
+
+    <div class="imgBox"><img src="assets/img/last.png" alt=""></div>
+</main>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <strong>정빈쌤의 학습상담소</strong>
+        <p>call : 010-4186-7415 / talk : 107wjd</p>
+    </div>
+</footer>
+
+<div class="floating-buttons">
+    <a href="tel:010-4186-7415" class="float-btn">
+        <img src="assets/img/call.png" alt="전화">
+    </a>
+    <a href="https://open.kakao.com/o/s4veBH0h"
+       target="_blank"
+       rel="noopener"
+       class="float-btn">
+        <img src="assets/img/kakaotalk.png" alt="카카오톡 상담">
+    </a>
+    <a href="https://naver.me/5jBFS7yV"
+       target="_blank"
+       rel="noopener"
+       class="float-btn">
+        <img src="assets/img/naverform.png" alt="상담 예약">
+    </a>
+    <a href="#top"
+       class="float-btn">
+        <img src="assets/img/topMove.png" alt="맨위로">
+    </a>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
